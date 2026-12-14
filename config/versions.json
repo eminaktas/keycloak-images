@@ -13,7 +13,7 @@
       "active": true,
       "version": "26.4.18",
       "resourcesVersion": "26.4.7",
-      "revision": 2,
+      "revision": 3,
       "upstreamCommit": "74557da96da23ec4a504487854276710fe5e1ed3",
       "javaVersion": 21
     },
@@ -22,7 +22,7 @@
       "active": true,
       "version": "26.6.9",
       "resourcesVersion": "26.6.4",
-      "revision": 2,
+      "revision": 3,
       "upstreamCommit": "db172a9344ac21ef0ed67bb8bece3676f048f38a",
       "javaVersion": 21
     },
@@ -31,7 +31,7 @@
       "active": true,
       "version": "26.8.2",
       "resourcesVersion": "26.8.2",
-      "revision": 0,
+      "revision": 1,
       "upstreamCommit": "e514445f9dcdabc5bdcf67cab56c1e49655de067",
       "javaVersion": 21
     }

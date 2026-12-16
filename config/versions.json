@@ -11,28 +11,28 @@
     {
       "track": "26.4",
       "active": true,
-      "version": "26.4.18",
+      "version": "26.4.19",
       "resourcesVersion": "26.4.7",
-      "revision": 3,
-      "upstreamCommit": "74557da96da23ec4a504487854276710fe5e1ed3",
+      "revision": 0,
+      "upstreamCommit": "15e873c6a4224e2b1c483d34d577dc284b1a5074",
       "javaVersion": 21
     },
     {
       "track": "26.6",
       "active": true,
-      "version": "26.6.9",
+      "version": "26.6.10",
       "resourcesVersion": "26.6.4",
-      "revision": 3,
-      "upstreamCommit": "db172a9344ac21ef0ed67bb8bece3676f048f38a",
+      "revision": 0,
+      "upstreamCommit": "aafe9ec0a208bebc78fd2a52d3ffdc6a83f3b246",
       "javaVersion": 21
     },
     {
       "track": "26.8",
       "active": true,
-      "version": "26.8.2",
-      "resourcesVersion": "26.8.2",
-      "revision": 1,
-      "upstreamCommit": "e514445f9dcdabc5bdcf67cab56c1e49655de067",
+      "version": "26.8.3",
+      "resourcesVersion": "26.8.3",
+      "revision": 0,
+      "upstreamCommit": "877a59c2b810b774b743818e805d132983803b0c",
       "javaVersion": 21
     }
   ]

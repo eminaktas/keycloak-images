@@ -29,10 +29,10 @@
     {
       "track": "26.8",
       "active": true,
-      "version": "26.8.3",
-      "resourcesVersion": "26.8.3",
-      "revision": 1,
-      "upstreamCommit": "877a59c2b810b774b743818e805d132983803b0c",
+      "version": "26.8.4",
+      "resourcesVersion": "26.8.4",
+      "revision": 0,
+      "upstreamCommit": "25276dfef2cd63ca74882346ba44a4d90cf31488",
       "javaVersion": 21
     }
   ]
